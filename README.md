@@ -160,17 +160,3 @@ Creates pods with ImagePullBackOff, CrashLoopBackOff, resource constraints, and 
 **kubectl connection refused:** Check `kubectl config view` and verify cluster is up
 
 **EC2 not responding:** Wait 2-3 minutes for cloud-init to finish. SSH in and check `sudo systemctl status nginx` if still broken
-
-**No default VPC:** The script creates one automatically now
-
-## Cost
-
-t2.micro is free tier eligible (750 hours/month for 12 months). After that it's about $8.50/month if left running. S3 and DynamoDB state management costs less than $0.02/month.
-
-Clean up resources when done.
-
-## Notes
-
-The EC2 automation uses Terraform with proper state management. The troubleshooter is read-only and safe in production.
-
-All scripts have error handling. Read the errors.
