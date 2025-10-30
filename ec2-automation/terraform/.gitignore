@@ -1,0 +1,34 @@
+# Terraform files
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfplan
+tfplan
+terraform.tfvars.backup
+
+# SSH Keys
+*.pem
+*.pub
+ec2-webserver-terraform-key
+ec2-webserver-terraform-key.pub
+
+# Backend config (generated)
+backend-config.tfvars
+
+# Downloaded files
+downloaded_index.html
+
+# Output files
+outputs.json
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+

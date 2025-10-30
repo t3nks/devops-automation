@@ -1,0 +1,299 @@
+<mxfile host="app.diagrams.net" modified="2025-10-30T00:00:00.000Z" agent="5.0" version="22.0.0">
+  <diagram name="Software Lifecycle Workflow" id="software-lifecycle">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1000" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        
+        <!-- Background -->
+        <mxCell id="background" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F5F7FA;strokeColor=none;" vertex="1" parent="1">
+          <mxGeometry x="0" y="0" width="1600" height="1000" as="geometry" />
+        </mxCell>
+        
+        <!-- Title -->
+        <mxCell id="title" value="Software Development Lifecycle" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=34;fontStyle=1;fontColor=#FF1493;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="450" y="30" width="700" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="subtitle" value="CI/CD Pipeline - Build, Test, Deploy, Monitor" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontColor=#87CEEB;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="450" y="75" width="700" height="35" as="geometry" />
+        </mxCell>
+        
+        <!-- Main Pipeline Lane -->
+        <mxCell id="pipeline-lane" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#87CEEB;strokeWidth=3;dashed=1;dashPattern=12 12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="150" width="1480" height="320" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="pipeline-label" value="Main Pipeline Flow" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#87CEEB;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="80" y="160" width="200" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 1: Source Control -->
+        <mxCell id="stage1" value="&lt;b&gt;1. SOURCE CONTROL&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="100" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage1-detail" value="Git Repository&lt;br&gt;Branch Strategy&lt;br&gt;Pull Request&lt;br&gt;Code Review" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="100" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 2: CI Trigger -->
+        <mxCell id="stage2" value="&lt;b&gt;2. CI TRIGGER&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6F0;strokeColor=#FF1493;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="280" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage2-detail" value="Webhook Event&lt;br&gt;Jenkins/GitLab CI&lt;br&gt;Auto Build&lt;br&gt;Pipeline Start" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FF1493;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="280" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 3: Build -->
+        <mxCell id="stage3" value="&lt;b&gt;3. BUILD&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6F0;strokeColor=#FF1493;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="460" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage3-detail" value="Compile Code&lt;br&gt;Dependencies&lt;br&gt;Unit Tests&lt;br&gt;Static Analysis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FF1493;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="460" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 4: Test -->
+        <mxCell id="stage4" value="&lt;b&gt;4. TEST&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="640" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage4-detail" value="Integration Tests&lt;br&gt;Security Scan&lt;br&gt;Code Coverage&lt;br&gt;Quality Gates" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="640" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 5: Package -->
+        <mxCell id="stage5" value="&lt;b&gt;5. PACKAGE&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6F0;strokeColor=#FF1493;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="820" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage5-detail" value="Build Artifacts&lt;br&gt;Docker Images&lt;br&gt;Version Tag&lt;br&gt;Push Registry" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FF1493;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="820" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 6: Deploy Staging -->
+        <mxCell id="stage6" value="&lt;b&gt;6. STAGING&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage6-detail" value="Deploy to Staging&lt;br&gt;E2E Tests&lt;br&gt;UAT Validation&lt;br&gt;Smoke Tests" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1000" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 7: Production Deploy -->
+        <mxCell id="stage7" value="&lt;b&gt;7. PRODUCTION&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6F0;strokeColor=#FF1493;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage7-detail" value="Blue/Green Deploy&lt;br&gt;Canary Release&lt;br&gt;Rolling Update&lt;br&gt;Health Check" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FF1493;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Stage 8: Monitor -->
+        <mxCell id="stage8" value="&lt;b&gt;8. MONITOR&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=12;strokeWidth=2.5;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="200" width="140" height="40" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="stage8-detail" value="Logs &amp; Metrics&lt;br&gt;APM Tracing&lt;br&gt;Alerting&lt;br&gt;Dashboards" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2;align=center;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1360" y="250" width="140" height="80" as="geometry" />
+        </mxCell>
+        
+        <!-- Pipeline Arrows -->
+        <mxCell id="arrow1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#87CEEB;" edge="1" parent="1" source="stage1" target="stage2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#FF1493;" edge="1" parent="1" source="stage2" target="stage3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#87CEEB;" edge="1" parent="1" source="stage3" target="stage4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#FF1493;" edge="1" parent="1" source="stage4" target="stage5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#87CEEB;" edge="1" parent="1" source="stage5" target="stage6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#FF1493;" edge="1" parent="1" source="stage6" target="stage7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#87CEEB;" edge="1" parent="1" source="stage7" target="stage8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        
+        <!-- Support Layer -->
+        <mxCell id="support-lane" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FF1493;strokeWidth=3;dashed=1;dashPattern=12 12;" vertex="1" parent="1">
+          <mxGeometry x="60" y="530" width="1480" height="210" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="support-label" value="Infrastructure &amp; Operations Layer" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=14;fontColor=#FF1493;fontStyle=1;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="80" y="540" width="300" height="25" as="geometry" />
+        </mxCell>
+        
+        <!-- Infrastructure as Code -->
+        <mxCell id="iac" value="&lt;b&gt;Infrastructure as Code&lt;/b&gt;&lt;br&gt;Terraform&lt;br&gt;Ansible&lt;br&gt;CloudFormation" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2.5;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="100" y="590" width="160" height="110" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow-iac" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2.5;strokeColor=#87CEEB;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="stage6-detail" target="iac">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="400" />
+              <mxPoint x="180" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Container Orchestration -->
+        <mxCell id="orchestration" value="&lt;b&gt;Container Platform&lt;/b&gt;&lt;br&gt;Kubernetes&lt;br&gt;Docker Swarm&lt;br&gt;ECS/EKS" style="ellipse;shape=cloud;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2.5;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="310" y="585" width="200" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow-k8s" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2.5;strokeColor=#FF1493;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="stage7-detail" target="orchestration">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1250" y="400" />
+              <mxPoint x="410" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Artifact Repository -->
+        <mxCell id="artifacts" value="&lt;b&gt;Artifact Repository&lt;/b&gt;&lt;br&gt;Docker Registry&lt;br&gt;Artifactory&lt;br&gt;Nexus/Harbor" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#FFE6F0;strokeColor=#FF1493;fontSize=11;strokeWidth=2.5;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="560" y="590" width="150" height="110" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow-artifacts" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;strokeWidth=2.5;strokeColor=#FF1493;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="stage5-detail" target="artifacts">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="890" y="400" />
+              <mxPoint x="635" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Observability -->
+        <mxCell id="observability" value="&lt;b&gt;Observability Stack&lt;/b&gt;&lt;br&gt;Prometheus&lt;br&gt;Grafana&lt;br&gt;ELK/Datadog" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2.5;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="760" y="595" width="160" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow-obs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2.5;strokeColor=#87CEEB;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="stage8-detail" target="observability">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1430" y="400" />
+              <mxPoint x="840" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Security & Compliance -->
+        <mxCell id="security" value="&lt;b&gt;Security &amp; Compliance&lt;/b&gt;&lt;br&gt;SAST/DAST&lt;br&gt;Vault&lt;br&gt;Policy Checks" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6F0;strokeColor=#FF1493;fontSize=11;strokeWidth=2.5;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="970" y="595" width="170" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow-sec" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2.5;strokeColor=#FF1493;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="stage4-detail" target="security">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="400" />
+              <mxPoint x="1055" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- State Management -->
+        <mxCell id="state" value="&lt;b&gt;State Management&lt;/b&gt;&lt;br&gt;S3 Backend&lt;br&gt;Remote State&lt;br&gt;State Locking" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2.5;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="595" width="160" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow-state" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2.5;strokeColor=#87CEEB;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="stage6-detail" target="state">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="400" />
+              <mxPoint x="1270" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Rollback & Recovery -->
+        <mxCell id="rollback" value="&lt;b&gt;Rollback &amp; Recovery&lt;/b&gt;&lt;br&gt;Auto-Revert&lt;br&gt;Backup/Restore&lt;br&gt;Disaster Recovery" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0F0;strokeColor=#DC3545;fontSize=11;strokeWidth=2.5;dashed=1;dashPattern=8 8;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1400" y="595" width="160" height="100" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="arrow-rollback" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeWidth=2.5;strokeColor=#DC3545;dashed=1;dashPattern=8 8;" edge="1" parent="1" source="stage7-detail" target="rollback">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1250" y="400" />
+              <mxPoint x="1480" y="400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="rollback-label" value="on_failure()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#DC3545;fontSize=10;fontStyle=1;fontFamily=Courier New;" vertex="1" connectable="0" parent="arrow-rollback">
+          <mxGeometry x="-0.2" relative="1" as="geometry">
+            <mxPoint y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Feedback Loop -->
+        <mxCell id="feedback-arrow" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;strokeWidth=3.5;strokeColor=#87CEEB;dashed=1;dashPattern=12 12;" edge="1" parent="1" source="stage8-detail" target="stage1-detail">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1430" y="370" />
+              <mxPoint x="1430" y="790" />
+              <mxPoint x="170" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        
+        <mxCell id="feedback-label" value="continuous_feedback()" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];fontColor=#87CEEB;fontSize=13;fontStyle=1;fontFamily=Courier New;" vertex="1" connectable="0" parent="feedback-arrow">
+          <mxGeometry x="0.1" relative="1" as="geometry">
+            <mxPoint x="100" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        
+        <!-- Legend -->
+        <mxCell id="legend-box" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#2C3E50;strokeWidth=2.5;" vertex="1" parent="1">
+          <mxGeometry x="100" y="820" width="600" height="120" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-title" value="// PIPELINE LEGEND" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1;fontColor=#2C3E50;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="250" y="830" width="300" height="25" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-1" value="build_deploy_stage()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFE6F0;strokeColor=#FF1493;fontSize=11;strokeWidth=2;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="120" y="875" width="150" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-2" value="infrastructure_layer()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E6F7FF;strokeColor=#87CEEB;fontSize=11;strokeWidth=2;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="290" y="875" width="160" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-3" value="rollback_path()" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF0F0;strokeColor=#DC3545;fontSize=11;strokeWidth=2;dashed=1;dashPattern=6 6;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="470" y="875" width="130" height="30" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="legend-4" value="feedback.loop = true" style="text;html=1;strokeColor=#87CEEB;fillColor=#FFFFFF;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=11;fontFamily=Courier New;strokeWidth=2;dashed=1;dashPattern=6 6;" vertex="1" parent="1">
+          <mxGeometry x="620" y="875" width="160" height="30" as="geometry" />
+        </mxCell>
+        
+        <!-- Methodology Badges -->
+        <mxCell id="methodology" value="CI/CD Pipeline&lt;br&gt;DevOps Best Practices" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2C3E50;strokeColor=#1A252F;fontSize=12;fontStyle=1;fontColor=#FFFFFF;strokeWidth=2;fontFamily=Courier New;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="820" width="220" height="50" as="geometry" />
+        </mxCell>
+        
+        <mxCell id="automation" value="100% Automated" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#28A745;strokeColor=#1E7E34;fontSize=12;fontStyle=1;fontColor=#FFFFFF;strokeWidth=2;fontFamily=Courier New;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="885" width="220" height="40" as="geometry" />
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

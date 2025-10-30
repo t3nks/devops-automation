@@ -1,0 +1,98 @@
+---
+- name: Configure EC2 Web Server
+  hosts: webserver
+  become: yes
+  gather_facts: yes
+
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+        cache_valid_time: 3600
+
+    - name: Install Nginx
+      apt:
+        name: nginx
+        state: present
+
+    - name: Create custom index page
+      copy:
+        content: |
+          <!DOCTYPE html>
+          <html>
+          <head>
+              <title>DevOps Automation - EC2 Web Server</title>
+              <style>
+                  body {
+                      font-family: Arial, sans-serif;
+                      max-width: 800px;
+                      margin: 50px auto;
+                      padding: 20px;
+                      background-color: #f5f5f5;
+                  }
+                  .container {
+                      background-color: white;
+                      padding: 30px;
+                      border-radius: 8px;
+                      box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+                  }
+                  h1 {
+                      color: #333;
+                      border-bottom: 3px solid #007bff;
+                      padding-bottom: 10px;
+                  }
+                  .info {
+                      background-color: #e9ecef;
+                      padding: 15px;
+                      border-radius: 4px;
+                      margin: 20px 0;
+                  }
+                  .success {
+                      color: #28a745;
+                      font-weight: bold;
+                  }
+              </style>
+          </head>
+          <body>
+              <div class="container">
+                  <h1>DevOps Automation Project</h1>
+                  <p class="success">Web server successfully configured via Ansible!</p>
+                  
+                  <div class="info">
+                      <h3>Server Information:</h3>
+                      <p><strong>Hostname:</strong> {{ ansible_hostname }}</p>
+                      <p><strong>OS:</strong> {{ ansible_distribution }} {{ ansible_distribution_version }}</p>
+                      <p><strong>IP:</strong> {{ ansible_default_ipv4.address }}</p>
+                      <p><strong>Configured by:</strong> Ansible</p>
+                  </div>
+                  
+                  <h3>What was deployed:</h3>
+                  <ul>
+                      <li>Infrastructure provisioned with Terraform</li>
+                      <li>Web server configured with Ansible</li>
+                      <li>Nginx serving this custom page</li>
+                      <li>Automated end-to-end deployment</li>
+                  </ul>
+              </div>
+          </body>
+          </html>
+        dest: /var/www/html/index.html
+        owner: www-data
+        group: www-data
+        mode: '0644'
+
+    - name: Ensure Nginx is running
+      systemd:
+        name: nginx
+        state: started
+        enabled: yes
+
+    - name: Verify Nginx is responding
+      uri:
+        url: http://localhost
+        status_code: 200
+      register: result
+      retries: 3
+      delay: 2
+      until: result.status == 200
+

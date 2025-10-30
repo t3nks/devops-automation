@@ -1,0 +1,71 @@
+---
+# Test namespace
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: test-troubleshoot
+---
+# 1. Pod with wrong image (ImagePullBackOff)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: bad-image-pod
+  namespace: test-troubleshoot
+spec:
+  containers:
+  - name: nginx
+    image: nginx:nonexistent-tag-12345
+---
+# 2. Pod with resource limits that can't be met (Pending)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: high-resource-pod
+  namespace: test-troubleshoot
+spec:
+  containers:
+  - name: nginx
+    image: nginx:latest
+    resources:
+      requests:
+        memory: "500Gi"
+        cpu: "200"
+---
+# 3. Pod that crashes immediately (CrashLoopBackOff)
+apiVersion: v1
+kind: Pod
+metadata:
+  name: crash-pod
+  namespace: test-troubleshoot
+spec:
+  containers:
+  - name: crash
+    image: busybox:latest
+    command: ["sh", "-c", "exit 1"]
+---
+# 4. Working pod for comparison
+apiVersion: v1
+kind: Pod
+metadata:
+  name: working-pod
+  namespace: test-troubleshoot
+spec:
+  containers:
+  - name: nginx
+    image: nginx:latest
+---
+# 5. Pod with init container failure
+apiVersion: v1
+kind: Pod
+metadata:
+  name: init-failure-pod
+  namespace: test-troubleshoot
+spec:
+  initContainers:
+  - name: init-fail
+    image: busybox:latest
+    command: ["sh", "-c", "exit 1"]
+  containers:
+  - name: nginx
+    image: nginx:latest
+
